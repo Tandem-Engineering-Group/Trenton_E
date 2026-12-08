@@ -1,0 +1,6 @@
+# Publish only the encrypted page and these notes. Everything else stays local.
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
