@@ -1,8 +1,9 @@
 # Trenton_E
 
 One password-protected page by the Tandem Eng team. The page is a single encrypted file (AES-256, decrypted in the
-browser). Without the access key the hosted file cannot be read, so it is safe on public hosting.
+browser). Without the access key the hosted file cannot be read.
 
-The access key is not stored in this repo; the Tandem Eng team issues it.
+The access key is not stored in this repo; the Tandem Eng team issues it, separately from the link.
 
-To close the page: delete this repo or turn off its Pages site.
+Removing the site stops new visits, but copies already downloaded (and every earlier version in this repo's history)
+stay readable with the key. To retire the content for good, re-encrypt with a new key.
